@@ -58,11 +58,11 @@ The following is the intended repository organization. If your actual folders or
 ```text
 Traffic-Light-Controller/
 ├── src/
-│   └── traffic_light.v
+│   └── design.sv
 ├── testbench/
 │   └── traffic_light_tb.v
 ├── docs/
-│   └── Traffic_Light_Controller_Report.pdf
+│   └── Traffic_Light_Controller_Completed_Report.pdf
 ├── simulation/
 │   └── waveform.png
 ├── README.md
